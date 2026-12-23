@@ -431,7 +431,7 @@
       "desc": "After using her Skill, Ruan Mei gains Overtone, lasting for #3[i] turn(s). This duration decreases by 1 at the start of Ruan Mei's every turn. When Ruan Mei has Overtone, all allies' DMG increases by <span style=\"color:#f29e38ff\">#1[f1]%</span> and Weakness Break Efficiency increases by #2[i]%.",
       "simpleDesc": "After using her Skill, Ruan Mei gains Overtone. When Ruan Mei has Overtone, increase all allies' <span style=\"color:#f29e38ff\">DMG</span> and <span style=\"color:#f29e38ff\">Weakness Break Efficiency</span>.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -767,7 +767,7 @@
       "desc": "Ruan Mei deploys a Zone that lasts for #2[i] turns. The Zone's duration decreases by 1 at the start of her turn.<br>While inside the Zone, all allies' All-Type RES PEN increases by <span style=\"color:#f29e38ff\">#1[f1]%</span> and their attacks apply Thanatoplum Rebloom to the enemies hit.<br>When these enemies attempt to recover from <u>Weakness Break</u>, Thanatoplum Rebloom is triggered, extending the duration of their <u>Weakness Break</u>, <u>delaying their action</u> by an amount equal to #3[i]% of Ruan Mei's Break Effect plus #4[i]%, and dealing Break DMG equal to <span style=\"color:#f29e38ff\">#5[i]%</span> of Ruan Mei's Ice <u>Break DMG</u>.<br>Enemy targets cannot have Thanatoplum Rebloom re-applied to them until they recover from <u>Weakness Break</u>.",
       "simpleDesc": "Increases <span style=\"color:#f29e38ff\">All-Type RES PEN</span> for all allies, and their attacks apply Thanatoplum Rebloom to enemies hit.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1158,7 +1158,7 @@
       "desc": "Increases SPD by <span style=\"color:#f29e38ff\">#1[f1]%</span> for all teammates (i.e., excluding this unit). When allies Break an enemy target's Weakness, Ruan Mei deals to this enemy target Break DMG equal to <span style=\"color:#f29e38ff\">#2[f1]%</span> of her Ice <u>Break DMG</u>.",
       "simpleDesc": "Increases <span style=\"color:#f29e38ff\">SPD</span> for all teammates (i.e., excluding this unit). Breaking an enemy target's Weakness will <span style=\"color:#f29e38ff\">additionally deal Ice Break DMG</span>.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -2090,5 +2090,97 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 118,
+        "id": "watchmaker_master_of_dream_machinations",
+        "name": "Watchmaker, Master of Dream Machinations"
+      },
+      {
+        "_id": 111,
+        "id": "thief_of_shooting_meteor",
+        "name": "Thief of Shooting Meteor"
+      },
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 307,
+        "id": "talia_kingdom_of_banditry",
+        "name": "Talia: Kingdom of Banditry"
+      },
+      {
+        "_id": 312,
+        "id": "penacony_land_of_the_dreams",
+        "name": "Penacony, Land of the Dreams"
+      },
+      {
+        "_id": 308,
+        "id": "sprightly_vonwacq",
+        "name": "Sprightly Vonwacq"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "BreakDamageAddedRatioBase",
+          "name": "Break Effect"
+        },
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "BreakDamageAddedRatioBase",
+        "name": "Break Effect"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "StatusResistanceBase",
+        "name": "Effect RES"
+      }
+    ],
+    "scoreRanks": [
+      227,
+      176
+    ]
+  }
 }

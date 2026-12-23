@@ -2,7 +2,7 @@
   "_id": 8009,
   "id": "trailblazer_elation_boy",
   "name": "Trailblazer Elation",
-  "description": "A {F#girl}{M#boy} who boarded the Astral Express.\n{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+  "description": "A boy who boarded the Astral Express.\nHe chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
   "rarity": 5,
   "combat_type": {
     "id": "thunder",
@@ -749,7 +749,7 @@
       "desc": "Gains #6[i] <u>Punchline</u> point(s). Increases the CRIT DMG of one designated ally by <span style=\"color:#f29e38ff\">#1[i]%</span> for #2[i] turn(s), and dispels <u>Crowd Control debuffs</u> on them.<br>If the target has Elation Skill, they additionally gain #4[i] point(s) of \"<u>Certified Banger</u>\" and immediately use their Elation Skill 1 time, taking into account a fixed amount of #5[i] <u>Punchline</u> point(s). If the enemy target is defeated before the Elation Skill is unleashed, then the Elation Skill is instead launched on a newly entering enemy target.<br>If the target does not have Elation Skill, their <u>action advances</u> by #3[i]%.",
       "simpleDesc": "Gains <u>Punchline</u>. Increases the CRIT DMG of one designated ally, and dispels <u>Crowd Control debuffs</u> on that target. If the target has Elation Skill, the <span style=\"color:#f29e38ff\">target additionally gains \"<u>Certified Banger</u>\"</span> and <span style=\"color:#f29e38ff\">immediately uses their Elation Skill</span>. Otherwise, their <u>action advances</u>.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1154,7 +1154,7 @@
       "desc": "After using an attack, regenerates a fixed amount of #1[i] Energy and gains #2[i] <u>Punchline</u> point(s).<br>When the Trailblazer holds \"<u>Certified Banger</u>,\" their Skill additionally deals <span style=\"color:#f29e38ff\">#3[i]%</span> Lightning <u>Elation DMG</u> to all enemies. This DMG is calculated using the highest \"<u>Certified Banger</u>\" value among all allies.",
       "simpleDesc": "After using an attack, regenerates Energy and gains <u>Punchline</u>.<br>When the Trailblazer holds \"<u>Certified Banger</u>,\" their Skill additionally deals minor Lightning <u>Elation DMG</u> to all enemies.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -2629,5 +2629,101 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 130,
+        "id": "diviner_of_distant_reach",
+        "name": "Diviner of Distant Reach"
+      },
+      {
+        "_id": 129,
+        "id": "everglorious_magical_girl",
+        "name": "Ever-Glorious Magical Girl"
+      },
+      {
+        "_id": 102,
+        "id": "musketeer_of_wild_wheat",
+        "name": "Musketeer of Wild Wheat"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      },
+      {
+        "_id": 325,
+        "id": "punklorde_stage_zero",
+        "name": "Punklorde Stage Zero"
+      },
+      {
+        "_id": 301,
+        "id": "space_sealing_station",
+        "name": "Space Sealing Station"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "CriticalDamageBase",
+          "name": "CRIT DMG"
+        },
+        {
+          "key": "CriticalChanceBase",
+          "name": "CRIT Rate"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        },
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        },
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "CriticalChanceBase",
+        "name": "CRIT Rate"
+      },
+      {
+        "key": "CriticalDamageBase",
+        "name": "CRIT DMG"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "AttackAddedRatio",
+        "name": "ATK"
+      }
+    ],
+    "scoreRanks": [
+      264,
+      206
+    ]
+  }
 }

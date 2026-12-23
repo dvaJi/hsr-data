@@ -438,7 +438,7 @@
       "desc": "Deploys a Zone for #1[i] turn(s). This duration decreases by 1 at the start of this unit's every turn. While the Zone is active, increases all allies' Elation by an amount equal to <span style=\"color:#f29e38ff\">#2[f1]%</span> of Yao Guang's Elation. After Yao Guang uses Basic ATK or Skill, gains #3[i] <u>Punchline</u>.",
       "simpleDesc": "Deploys a Zone that <span style=\"color:#f29e38ff\">increases Elation</span> for all ally targets. After Yao Guang uses Basic ATK or Skill, <span style=\"color:#f29e38ff\">gains <u>Punchline</u></span>.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -780,7 +780,7 @@
       "desc": "Gains #1[i] <u>Punchline</u>. <u>Aha</u> immediately gains 1 <u>extra turn</u> where a fixed amount of #4[i] <u>Punchline</u> is taken into account. This turn does not consume <u>Punchline</u>, and increases all allies' All-Type <u>RES PEN</u> by <span style=\"color:#f29e38ff\">#2[f1]%</span> for #3[i] turn(s).",
       "simpleDesc": "<span style=\"color:#f29e38ff\">Gains <u>Punchline</u></span>. Immediately grants <span style=\"color:#f29e38ff\"><u>Aha</u></span> 1 <span style=\"color:#f29e38ff\"><u>extra turn</u></span> where a fixed amount of <u>Punchline</u> is taken into account, and increases all allies' All-Type <u>RES PEN</u>.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1176,7 +1176,7 @@
       "desc": "While Yao Guang holds \"<u>Certified Banger</u>\":<br>After an ally target uses an attack, triggers the \"Great Boon\" effect, dealing 1 additional instance of <span style=\"color:#f29e38ff\">#1[f1]%</span> <u>Elation DMG</u> of the corresponding Type to 1 random hit target. If this attack consumes Skill Points, then additionally triggers \"Great Boon\" 1 time.<br>When triggering the \"Great Boon\" effect, if the attacker's Elation is lower than that of Yao Guang, then this instance of <u>Elation DMG</u> will take Yao Guang's Elation into calculation.<br>Triggering the \"Great Boon\" effect is not considered as using 1 instance of attack.",
       "simpleDesc": "While Yao Guang is in possession of \"<u>Certified Banger</u>,\" after an ally target uses an attack, triggers \"Great Boon\": <span style=\"color:#f29e38ff\">Additionally deals</span> 1 instance of minor <span style=\"color:#f29e38ff\"><u>Elation DMG</u></span> of the corresponding Type to 1 random hit target. If this attack consumes Skill Points, this effect triggers 1 extra time. This effect is not considered as using 1 instance of attack.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1496,7 +1496,7 @@
       "desc": "After using Technique, automatically triggers Skill 1 time at the start of the next battle without consuming any Skill Points. When Yao Guang is in the team, breaking destructible objects immediately grants Fortune Pouch, up to #1[i] within every Earth Week.",
       "simpleDesc": "Upon entering combat, automatically triggers Skill 1 time. When Yao Guang is in the team, immediately gains Fortune Pouch when breaking destructible objects.",
       "type": "Technique",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -2721,5 +2721,88 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 130,
+        "id": "diviner_of_distant_reach",
+        "name": "Diviner of Distant Reach"
+      },
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      },
+      {
+        "_id": 308,
+        "id": "sprightly_vonwacq",
+        "name": "Sprightly Vonwacq"
+      },
+      {
+        "_id": 310,
+        "id": "broken_keel",
+        "name": "Broken Keel"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "CriticalDamageBase",
+          "name": "CRIT DMG"
+        },
+        {
+          "key": "CriticalChanceBase",
+          "name": "CRIT Rate"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "CriticalDamageBase",
+        "name": "CRIT DMG"
+      },
+      {
+        "key": "CriticalChanceBase",
+        "name": "CRIT Rate"
+      }
+    ],
+    "scoreRanks": [
+      190,
+      128
+    ]
+  }
 }

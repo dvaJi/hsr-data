@@ -2,7 +2,7 @@
   "_id": 8006,
   "id": "trailblazer_harmony_girl",
   "name": "Trailblazer Harmony",
-  "description": "A {F#girl}{M#boy} who boarded the Astral Express.\n{F#She}{M#He} chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
+  "description": "A girl who boarded the Astral Express.\nShe chose to travel with the Astral Express to eliminate the dangers posed by the Stellaron.",
   "rarity": 5,
   "combat_type": {
     "id": "imaginary",
@@ -740,7 +740,7 @@
       "desc": "Grants all allies the Backup Dancer effect, lasting for #1[i] turn(s). This duration decreases by 1 at the start of Trailblazer's every turn. Allies with the Backup Dancer effect have their Break Effect increased by <span style=\"color:#f29e38ff\">#3[i]%</span>. And when they attack enemy targets that are in the <u>Weakness Broken state</u>, the Toughness Reduction of the attack will be converted into 1 instance of <u>Super Break DMG</u>.",
       "simpleDesc": "Grants all allies the Backup Dancer effect. Allies with Backup Dancer have their <span style=\"color:#f29e38ff\">Break Effect increased</span> and additionally deal <span style=\"color:#f29e38ff\"><u>Super Break DMG</u></span> 1 time when they attack enemy targets that are <u>Weakness Broken</u>.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1084,7 +1084,7 @@
       "desc": "The Trailblazer immediately regenerates <span style=\"color:#f29e38ff\">#1[f1]</span> Energy when an enemy target's Weakness is Broken.",
       "simpleDesc": "The Trailblazer regenerates Energy when an enemy target's Weakness is Broken.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1381,7 +1381,7 @@
       "desc": "After the Technique is used, at the start of the next battle, all allies' Break Effect increases by #1[i]%, lasting for #2[i] turn(s).",
       "simpleDesc": "At the start of the next battle, increases all allies' Break Effect.",
       "type": "Technique",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1966,5 +1966,89 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 118,
+        "id": "watchmaker_master_of_dream_machinations",
+        "name": "Watchmaker, Master of Dream Machinations"
+      },
+      {
+        "_id": 111,
+        "id": "thief_of_shooting_meteor",
+        "name": "Thief of Shooting Meteor"
+      },
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 307,
+        "id": "talia_kingdom_of_banditry",
+        "name": "Talia: Kingdom of Banditry"
+      },
+      {
+        "_id": 316,
+        "id": "forge_of_the_kalpagni_lantern",
+        "name": "Forge of the Kalpagni Lantern"
+      },
+      {
+        "_id": 302,
+        "id": "fleet_of_the_ageless",
+        "name": "Fleet of the Ageless"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        },
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "BreakDamageAddedRatioBase",
+          "name": "Break Effect"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "BreakDamageAddedRatioBase",
+        "name": "Break Effect"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      }
+    ],
+    "scoreRanks": [
+      231,
+      180
+    ]
+  }
 }

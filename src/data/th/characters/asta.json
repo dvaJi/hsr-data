@@ -728,7 +728,7 @@
       "_id": 100903,
       "id": "astral_blessing",
       "name": "Astral Blessing",
-      "desc": "เพิ่มความเร็วของฝ่ายตัวเองทั้งหมด <span style=\"color:#f29e38ff\">#1[i]</span> หน่วย เป็นเวลา #2[i] เทิร์น",
+      "desc": "เพิ่มความเร็วของฝ่ายเราทั้งหมด <span style=\"color:#f29e38ff\">#1[i]</span> หน่วย เป็นเวลา #2[i] เทิร์น",
       "simpleDesc": "<span style=\"color:#f29e38ff\">เพิ่มความเร็ว</span>ของฝ่ายเราทั้งหมด",
       "type": "ท่าไม้ตาย",
       "tag": "สนับสนุน",
@@ -1043,7 +1043,7 @@
       "_id": 100904,
       "id": "astrometry",
       "name": "Astrometry",
-      "desc": "ทุกครั้งที่โจมตีโดนศัตรูเป้าหมายที่แตกต่างกัน 1 ตัวจะได้รับการชาร์จ 1 ชั้น หากศัตรูเป้าหมายที่ถูกโจมตีมีจุดอ่อนไฟ จะได้รับการชาร์จเพิ่มอีก 1 ชั้น<br>โดยการชาร์จทุกๆ 1 ชั้นของ Asta จะทำให้ ATK ของฝ่ายตัวเองทั้งหมดเพิ่มขึ้น <span style=\"color:#f29e38ff\">#1[f1]%</span> โดยเอฟเฟกต์นี้สามารถซ้อนทับได้สูงสุด #2[i] ชั้น<br>ตั้งแต่เทิร์นที่ 2 ของตัวเองเป็นต้นไป เมื่อเริ่มต้นเทิร์น จำนวนชั้นการชาร์จของ Asta จะลดลง #3[i] ชั้น",
+      "desc": "ทุกครั้งที่โจมตีโดนศัตรูเป้าหมายที่แตกต่างกัน 1 ตัวจะได้รับการชาร์จ 1 ชั้น หากศัตรูเป้าหมายที่ถูกโจมตีมีจุดอ่อนไฟ จะได้รับการชาร์จเพิ่มอีก 1 ชั้น<br>โดยการชาร์จทุกๆ 1 ชั้นของ Asta จะทำให้ ATK ของฝ่ายเราทั้งหมดเพิ่มขึ้น <span style=\"color:#f29e38ff\">#1[f1]%</span> โดยเอฟเฟกต์นี้สามารถซ้อนทับได้สูงสุด #2[i] ชั้น<br>ตั้งแต่เทิร์นที่ 2 ของตัวเองเป็นต้นไป เมื่อเริ่มต้นเทิร์น จำนวนชั้นการชาร์จของ Asta จะลดลง #3[i] ชั้น",
       "simpleDesc": "หลังจากทุกครั้งที่โจมตีโดนศัตรู 1 ตัวที่ต่างกัน จะได้รับการชาร์จ 1 ชั้น โดยสามารถซ้อนทับได้สูงสุด 5 ชั้น การชาร์จแต่ละชั้นสามารถทำให้ ATK ของฝ่ายเราทั้งหมดเพิ่มขึ้น และเมื่อเริ่มต้นเทิร์นของตัวเอง จำนวนชั้นการชาร์จจะลดลง",
       "type": "พรสวรรค์",
       "tag": "สนับสนุน",
@@ -1673,7 +1673,7 @@
       "embedBonusSkill": {
         "id": "ignite",
         "name": "Ignite",
-        "desc": "เมื่อ Asta อยู่ในการต่อสู้ DMG ไฟของฝ่ายตัวเองทั้งหมดจะเพิ่มขึ้น 18%",
+        "desc": "เมื่อ Asta อยู่ในการต่อสู้ DMG ไฟของฝ่ายเราทั้งหมดจะเพิ่มขึ้น 18%",
         "type": "",
         "tag": "",
         "levels": [
@@ -1952,5 +1952,97 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      },
+      {
+        "_id": 111,
+        "id": "thief_of_shooting_meteor",
+        "name": "Thief of Shooting Meteor"
+      },
+      {
+        "_id": 106,
+        "id": "guard_of_wuthering_snow",
+        "name": "Guard of Wuthering Snow"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 302,
+        "id": "fleet_of_the_ageless",
+        "name": "Fleet of the Ageless"
+      },
+      {
+        "_id": 310,
+        "id": "broken_keel",
+        "name": "Broken Keel"
+      },
+      {
+        "_id": 308,
+        "id": "sprightly_vonwacq",
+        "name": "Sprightly Vonwacq"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "CriticalChanceBase",
+          "name": "อัตราคริติคอล"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "ความเร็ว"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "FireAddedRatio",
+          "name": "เพิ่ม DMG ไฟ"
+        },
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "อัตราการฟื้นฟูพลังงาน"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "SpeedDelta",
+        "name": "ความเร็ว"
+      },
+      {
+        "key": "AttackAddedRatio",
+        "name": "ATK"
+      },
+      {
+        "key": "CriticalChanceBase",
+        "name": "อัตราคริติคอล"
+      },
+      {
+        "key": "CriticalDamageBase",
+        "name": "DMG คริติคอล"
+      }
+    ],
+    "scoreRanks": [
+      305,
+      259
+    ]
+  }
 }

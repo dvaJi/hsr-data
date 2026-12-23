@@ -428,7 +428,7 @@
       "desc": "Enables one designated ally character and their summon to immediately take action, and increases their DMG dealt by <span style=\"color:#f29e38ff\">#2[i]%</span>. If the target has a summon, then the DMG Boost effect is further boosted by an additional <span style=\"color:#f29e38ff\">#4[i]%</span>, lasting for #3[i] turn(s).<br>After using Skill on The Beatified, recovers 1 Skill Point.<br>When Sunday uses this ability on characters following the Path of Harmony, cannot trigger the \"immediate action\" effect.",
       "simpleDesc": "Enables one designated <span style=\"color:#f29e38ff\">ally character and their summon to immediately take action</span>, and increases their DMG dealt. If the target has a summon, then the DMG dealt increase is further boosted.<br>After using Skill on The Beatified, recovers 1 Skill Point.<br>When Sunday uses this ability on characters following the Path of Harmony, cannot trigger the \"immediate action\" effect.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -776,7 +776,7 @@
       "desc": "Regenerates Energy by #1[f1]% of Max Energy for one designated ally character, and turns the target and their summon into \"The Beatified.\" \"The Beatified\" have their CRIT DMG increased by an amount equal to <span style=\"color:#f29e38ff\">#2[f1]%</span> of Sunday's CRIT DMG plus <span style=\"color:#f29e38ff\">#4[f1]%</span>.<br>At the start of Sunday's every turn, the duration of \"The Beatified\" decreases by 1 turn, lasting for a total of #3[i] turn(s). And it only takes effect on the most recent target of the Ultimate (excluding Sunday himself). When Sunday is knocked down, \"The Beatified\" will also be dispelled.",
       "simpleDesc": "<span style=\"color:#f29e38ff\">Regenerates Energy</span> for one designated ally character and turns the target and their summon into \"The Beatified.\" \"The Beatified\" increases their CRIT DMG.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1124,7 +1124,7 @@
       "desc": "When using Skill, increases the target's CRIT Rate by <span style=\"color:#f29e38ff\">#1[f1]%</span>, lasting for #2[i] turn(s).",
       "simpleDesc": "When using Skill, increases the target's CRIT Rate.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1442,7 +1442,7 @@
       "desc": "After this Technique is used, the first time Sunday uses an ability on an ally target in the next battle, the target's DMG dealt increases by #1[i]%, lasting for #2[i] turn(s).",
       "simpleDesc": "After this Technique is used, the first time Sunday uses an ability on an ally target in the next battle, the target's DMG dealt increases.",
       "type": "Technique",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -2027,5 +2027,89 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 121,
+        "id": "sacerdos_relived_ordeal",
+        "name": "Sacerdos' Relived Ordeal"
+      },
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      },
+      {
+        "_id": 110,
+        "id": "eagle_of_twilight_line",
+        "name": "Eagle of Twilight Line"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      },
+      {
+        "_id": 310,
+        "id": "broken_keel",
+        "name": "Broken Keel"
+      },
+      {
+        "_id": 308,
+        "id": "sprightly_vonwacq",
+        "name": "Sprightly Vonwacq"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "CriticalDamageBase",
+          "name": "CRIT DMG"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "CriticalDamageBase",
+        "name": "CRIT DMG"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "StatusResistanceBase",
+        "name": "Effect RES"
+      }
+    ],
+    "scoreRanks": [
+      229,
+      170
+    ]
+  }
 }

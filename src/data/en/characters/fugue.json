@@ -428,7 +428,7 @@
       "desc": "Grants one designated ally \"Foxian Prayer\". Enters the \"Torrid Scorch\" state, lasting for #1[i] turn(s). The duration decreases by 1 at the start of Fugue's every turn. \"Foxian Prayer\" only takes effect on the most recent target of Fugue's Skill.<br>The ally target with \"Foxian Prayer\" increases their Break Effect by <span style=\"color:#f29e38ff\">#2[i]%</span> and can also reduce Toughness even when attacking enemies that don't have the corresponding Weakness Type, with the effect equivalent to #6[i]% of the original Toughness Reduction value. This cannot stack with other Toughness Reduction effects that also ignore Weakness Type.<br>While in the \"Torrid Scorch\" state, Fugue enhances her Basic ATK. Every time an ally target with \"Foxian Prayer\" attacks, Fugue has a #3[i]% <u>base chance</u> to reduce the attacked enemy target's DEF by <span style=\"color:#f29e38ff\">#4[i]%</span>, lasting for #5[i] turn(s).",
       "simpleDesc": "Grants one ally \"Foxian Prayer\", which <span style=\"color:#f29e38ff\">increases Break Effect</span>, and <span style=\"color:#f29e38ff\">enables to reduce Toughness when attacking enemies that don't have the corresponding Weakness Type</span>.<br>Makes this unit enter the \"Torrid Scorch\" state, enhancing Basic ATK. When ally units with \"Foxian Prayer\" attack, Fugue has a high chance to reduce the enemy target's DEF.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -1998,5 +1998,89 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 119,
+        "id": "iron_cavalry_against_the_scourge",
+        "name": "Iron Cavalry Against the Scourge"
+      },
+      {
+        "_id": 111,
+        "id": "thief_of_shooting_meteor",
+        "name": "Thief of Shooting Meteor"
+      },
+      {
+        "_id": 118,
+        "id": "watchmaker_master_of_dream_machinations",
+        "name": "Watchmaker, Master of Dream Machinations"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 316,
+        "id": "forge_of_the_kalpagni_lantern",
+        "name": "Forge of the Kalpagni Lantern"
+      },
+      {
+        "_id": 308,
+        "id": "sprightly_vonwacq",
+        "name": "Sprightly Vonwacq"
+      },
+      {
+        "_id": 307,
+        "id": "talia_kingdom_of_banditry",
+        "name": "Talia: Kingdom of Banditry"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "StatusProbabilityBase",
+          "name": "Effect Hit Rate"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        },
+        {
+          "key": "BreakDamageAddedRatioBase",
+          "name": "Break Effect"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "BreakDamageAddedRatioBase",
+        "name": "Break Effect"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "StatusProbabilityBase",
+        "name": "Effect Hit Rate"
+      }
+    ],
+    "scoreRanks": [
+      258,
+      200
+    ]
+  }
 }

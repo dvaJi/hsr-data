@@ -428,7 +428,7 @@
       "desc": "Increases the CRIT DMG of a single target ally by <span style=\"color:#f29e38ff\">#1[f1]%</span> of Sparkle's CRIT DMG plus <span style=\"color:#f29e38ff\">#2[f1]%</span>, lasting for #3[i] turn(s). And at the same time, Advances Forward this ally's action by #4[i]%.<br>When Sparkle uses this ability on herself, the Action Advance effect will not trigger.",
       "simpleDesc": "Increases an ally's <span style=\"color:#f29e38ff\">CRIT DMG</span> and Advances Forward their action.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -776,7 +776,7 @@
       "desc": "Recovers #2[i] Skill Points for the team and grants all allies Cipher. For allies with Cipher, each stack of the DMG Boost effect provided by Sparkle's Talent additionally increases by <span style=\"color:#f29e38ff\">#3[f1]%</span>, lasting for #4[i] turns.",
       "simpleDesc": "Recovers <span style=\"color:#f29e38ff\">Skill Points</span> for the team, and enables the DMG Boost provided by Sparkle's Talent to be additionally enhanced.",
       "type": "Ultimate",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 5,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1124,7 +1124,7 @@
       "desc": "While Sparkle is on the battlefield, additionally increases the max number of Skill Points by #3[i]. Whenever an ally consumes 1 Skill Point, all allies' DMG dealt increases by <span style=\"color:#f29e38ff\">#2[f1]%</span>. This effect lasts for #1[i] turn(s) and can stack up to #4[i] time(s).",
       "simpleDesc": "Increases the team's <span style=\"color:#f29e38ff\">Max Skill Points</span>. Whenever an ally consumes Skill Points, enables all allies to <span style=\"color:#f29e38ff\">deal more damage</span>.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1472,7 +1472,7 @@
       "desc": "After using Technique, grants all allies Misdirect for #2[i] seconds. Characters with Misdirect will not be detected by enemies, and entering combat in the Misdirect state recovers #1[i] Skill Point(s) for the team.",
       "simpleDesc": "After using Technique, grants all allies Misdirect. Characters with Misdirect will not be detected by enemies, and entering combat while in Misdirect recovers <span style=\"color:#f29e38ff\">Skill Points</span> for allies.",
       "type": "Technique",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1587,470 +1587,6 @@
     }
   ],
   "skillTreePoints": [
-    {
-      "id": 1306101,
-      "type": 3,
-      "children": [
-        {
-          "id": 1306202,
-          "type": 1,
-          "children": [
-            {
-              "id": 1306203,
-              "type": 1,
-              "children": [],
-              "embedBuff": {
-                "id": "hp_boost",
-                "name": "HP Boost",
-                "levelReq": 0,
-                "promotionReq": 3,
-                "statusList": [
-                  {
-                    "key": "Max HP increases by #1[f1]%",
-                    "value": 0.04
-                  }
-                ],
-                "materials": [
-                  {
-                    "id": "credit",
-                    "name": "Credit",
-                    "amount": 10000
-                  },
-                  {
-                    "id": "celestial_section",
-                    "name": "Celestial Section",
-                    "amount": 3
-                  },
-                  {
-                    "id": "fragments_of_impression",
-                    "name": "Fragments of Impression",
-                    "amount": 3
-                  }
-                ]
-              }
-            }
-          ],
-          "embedBuff": {
-            "id": "crit_dmg_boost",
-            "name": "CRIT DMG Boost",
-            "levelReq": 0,
-            "promotionReq": 2,
-            "statusList": [
-              {
-                "key": "CRIT DMG increases by #1[f1]%",
-                "value": 0.053
-              }
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 5000
-              },
-              {
-                "id": "firmament_note",
-                "name": "Firmament Note",
-                "amount": 3
-              },
-              {
-                "id": "tatters_of_thought",
-                "name": "Tatters of Thought",
-                "amount": 6
-              }
-            ]
-          }
-        }
-      ],
-      "embedBonusSkill": {
-        "id": "almanac",
-        "name": "Almanac",
-        "desc": "When using Basic ATK, additionally regenerates 10 Energy.",
-        "type": "",
-        "tag": "",
-        "levels": [
-          {
-            "level": 1,
-            "params": [
-              10
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 5000
-              },
-              {
-                "id": "firmament_note",
-                "name": "Firmament Note",
-                "amount": 3
-              },
-              {
-                "id": "past_evils_of_the_borehole_planet_disaster",
-                "name": "Past Evils of the Borehole Planet Disaster",
-                "amount": 1
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": 1306102,
-      "type": 3,
-      "children": [
-        {
-          "id": 1306205,
-          "type": 1,
-          "children": [
-            {
-              "id": 1306206,
-              "type": 1,
-              "children": [],
-              "embedBuff": {
-                "id": "crit_dmg_boost",
-                "name": "CRIT DMG Boost",
-                "levelReq": 0,
-                "promotionReq": 5,
-                "statusList": [
-                  {
-                    "key": "CRIT DMG increases by #1[f1]%",
-                    "value": 0.08
-                  }
-                ],
-                "materials": [
-                  {
-                    "id": "credit",
-                    "name": "Credit",
-                    "amount": 45000
-                  },
-                  {
-                    "id": "heavenly_melody",
-                    "name": "Heavenly Melody",
-                    "amount": 3
-                  },
-                  {
-                    "id": "shards_of_desires",
-                    "name": "Shards of Desires",
-                    "amount": 3
-                  }
-                ]
-              }
-            }
-          ],
-          "embedBuff": {
-            "id": "hp_boost",
-            "name": "HP Boost",
-            "levelReq": 0,
-            "promotionReq": 4,
-            "statusList": [
-              {
-                "key": "Max HP increases by #1[f1]%",
-                "value": 0.06
-              }
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 20000
-              },
-              {
-                "id": "celestial_section",
-                "name": "Celestial Section",
-                "amount": 5
-              },
-              {
-                "id": "fragments_of_impression",
-                "name": "Fragments of Impression",
-                "amount": 4
-              }
-            ]
-          }
-        }
-      ],
-      "embedBonusSkill": {
-        "id": "artificial_flower",
-        "name": "Artificial Flower",
-        "desc": "The CRIT DMG Boost effect provided by the Skill will be extended until the start of the target's next turn.",
-        "type": "",
-        "tag": "",
-        "levels": [
-          {
-            "level": 1,
-            "params": [],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 20000
-              },
-              {
-                "id": "celestial_section",
-                "name": "Celestial Section",
-                "amount": 5
-              },
-              {
-                "id": "tracks_of_destiny",
-                "name": "Tracks of Destiny",
-                "amount": 1
-              },
-              {
-                "id": "past_evils_of_the_borehole_planet_disaster",
-                "name": "Past Evils of the Borehole Planet Disaster",
-                "amount": 1
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": 1306103,
-      "type": 3,
-      "children": [
-        {
-          "id": 1306208,
-          "type": 1,
-          "children": [
-            {
-              "id": 1306209,
-              "type": 1,
-              "children": [],
-              "embedBuff": {
-                "id": "crit_dmg_boost",
-                "name": "CRIT DMG Boost",
-                "levelReq": 75,
-                "promotionReq": 0,
-                "statusList": [
-                  {
-                    "key": "CRIT DMG increases by #1[f1]%",
-                    "value": 0.107
-                  }
-                ],
-                "materials": [
-                  {
-                    "id": "credit",
-                    "name": "Credit",
-                    "amount": 160000
-                  },
-                  {
-                    "id": "heavenly_melody",
-                    "name": "Heavenly Melody",
-                    "amount": 8
-                  },
-                  {
-                    "id": "shards_of_desires",
-                    "name": "Shards of Desires",
-                    "amount": 8
-                  }
-                ]
-              }
-            },
-            {
-              "id": 1306210,
-              "type": 1,
-              "children": [],
-              "embedBuff": {
-                "id": "hp_boost",
-                "name": "HP Boost",
-                "levelReq": 80,
-                "promotionReq": 0,
-                "statusList": [
-                  {
-                    "key": "Max HP increases by #1[f1]%",
-                    "value": 0.08
-                  }
-                ],
-                "materials": [
-                  {
-                    "id": "credit",
-                    "name": "Credit",
-                    "amount": 160000
-                  },
-                  {
-                    "id": "heavenly_melody",
-                    "name": "Heavenly Melody",
-                    "amount": 8
-                  },
-                  {
-                    "id": "shards_of_desires",
-                    "name": "Shards of Desires",
-                    "amount": 8
-                  }
-                ]
-              }
-            }
-          ],
-          "embedBuff": {
-            "id": "effect_res_boost",
-            "name": "Effect RES Boost",
-            "levelReq": 0,
-            "promotionReq": 6,
-            "statusList": [
-              {
-                "key": "Effect RES increases by #1[f1]%",
-                "value": 0.06
-              }
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 160000
-              },
-              {
-                "id": "heavenly_melody",
-                "name": "Heavenly Melody",
-                "amount": 8
-              },
-              {
-                "id": "shards_of_desires",
-                "name": "Shards of Desires",
-                "amount": 8
-              }
-            ]
-          }
-        }
-      ],
-      "embedBonusSkill": {
-        "id": "nocturne",
-        "name": "Nocturne",
-        "desc": "Increases all allies' ATK by 15%. When there are 1/2/3 Quantum-Type allies in the team, additionally increases Quantum-Type allies' ATK by 5%/15%/30%.",
-        "type": "",
-        "tag": "",
-        "levels": [
-          {
-            "level": 1,
-            "params": [
-              0.05,
-              0.15,
-              0.3,
-              0.15
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 160000
-              },
-              {
-                "id": "heavenly_melody",
-                "name": "Heavenly Melody",
-                "amount": 8
-              },
-              {
-                "id": "tracks_of_destiny",
-                "name": "Tracks of Destiny",
-                "amount": 1
-              },
-              {
-                "id": "past_evils_of_the_borehole_planet_disaster",
-                "name": "Past Evils of the Borehole Planet Disaster",
-                "amount": 1
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": 1306201,
-      "type": 1,
-      "children": [
-        {
-          "id": 1306204,
-          "type": 1,
-          "children": [],
-          "embedBuff": {
-            "id": "effect_res_boost",
-            "name": "Effect RES Boost",
-            "levelReq": 0,
-            "promotionReq": 3,
-            "statusList": [
-              {
-                "key": "Effect RES increases by #1[f1]%",
-                "value": 0.04
-              }
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 10000
-              },
-              {
-                "id": "celestial_section",
-                "name": "Celestial Section",
-                "amount": 3
-              },
-              {
-                "id": "fragments_of_impression",
-                "name": "Fragments of Impression",
-                "amount": 3
-              }
-            ]
-          }
-        },
-        {
-          "id": 1306207,
-          "type": 1,
-          "children": [],
-          "embedBuff": {
-            "id": "hp_boost",
-            "name": "HP Boost",
-            "levelReq": 0,
-            "promotionReq": 5,
-            "statusList": [
-              {
-                "key": "Max HP increases by #1[f1]%",
-                "value": 0.06
-              }
-            ],
-            "materials": [
-              {
-                "id": "credit",
-                "name": "Credit",
-                "amount": 45000
-              },
-              {
-                "id": "heavenly_melody",
-                "name": "Heavenly Melody",
-                "amount": 3
-              },
-              {
-                "id": "shards_of_desires",
-                "name": "Shards of Desires",
-                "amount": 3
-              }
-            ]
-          }
-        }
-      ],
-      "embedBuff": {
-        "id": "hp_boost",
-        "name": "HP Boost",
-        "levelReq": 1,
-        "promotionReq": 0,
-        "statusList": [
-          {
-            "key": "Max HP increases by #1[f1]%",
-            "value": 0.04
-          }
-        ],
-        "materials": [
-          {
-            "id": "credit",
-            "name": "Credit",
-            "amount": 2500
-          },
-          {
-            "id": "tatters_of_thought",
-            "name": "Tatters of Thought",
-            "amount": 2
-          }
-        ]
-      }
-    },
     {
       "id": 11306101,
       "type": 3,
@@ -2515,6 +2051,554 @@
           }
         ]
       }
+    },
+    {
+      "id": 1306101,
+      "type": 3,
+      "children": [
+        {
+          "id": 1306202,
+          "type": 1,
+          "children": [
+            {
+              "id": 1306203,
+              "type": 1,
+              "children": [],
+              "embedBuff": {
+                "id": "hp_boost",
+                "name": "HP Boost",
+                "levelReq": 0,
+                "promotionReq": 3,
+                "statusList": [
+                  {
+                    "key": "Max HP increases by #1[f1]%",
+                    "value": 0.04
+                  }
+                ],
+                "materials": [
+                  {
+                    "id": "credit",
+                    "name": "Credit",
+                    "amount": 10000
+                  },
+                  {
+                    "id": "celestial_section",
+                    "name": "Celestial Section",
+                    "amount": 3
+                  },
+                  {
+                    "id": "fragments_of_impression",
+                    "name": "Fragments of Impression",
+                    "amount": 3
+                  }
+                ]
+              }
+            }
+          ],
+          "embedBuff": {
+            "id": "crit_dmg_boost",
+            "name": "CRIT DMG Boost",
+            "levelReq": 0,
+            "promotionReq": 2,
+            "statusList": [
+              {
+                "key": "CRIT DMG increases by #1[f1]%",
+                "value": 0.053
+              }
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 5000
+              },
+              {
+                "id": "firmament_note",
+                "name": "Firmament Note",
+                "amount": 3
+              },
+              {
+                "id": "tatters_of_thought",
+                "name": "Tatters of Thought",
+                "amount": 6
+              }
+            ]
+          }
+        }
+      ],
+      "embedBonusSkill": {
+        "id": "almanac",
+        "name": "Almanac",
+        "desc": "When using Basic ATK, additionally regenerates 10 Energy.",
+        "type": "",
+        "tag": "",
+        "levels": [
+          {
+            "level": 1,
+            "params": [
+              10
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 5000
+              },
+              {
+                "id": "firmament_note",
+                "name": "Firmament Note",
+                "amount": 3
+              },
+              {
+                "id": "past_evils_of_the_borehole_planet_disaster",
+                "name": "Past Evils of the Borehole Planet Disaster",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 1306102,
+      "type": 3,
+      "children": [
+        {
+          "id": 1306205,
+          "type": 1,
+          "children": [
+            {
+              "id": 1306206,
+              "type": 1,
+              "children": [],
+              "embedBuff": {
+                "id": "crit_dmg_boost",
+                "name": "CRIT DMG Boost",
+                "levelReq": 0,
+                "promotionReq": 5,
+                "statusList": [
+                  {
+                    "key": "CRIT DMG increases by #1[f1]%",
+                    "value": 0.08
+                  }
+                ],
+                "materials": [
+                  {
+                    "id": "credit",
+                    "name": "Credit",
+                    "amount": 45000
+                  },
+                  {
+                    "id": "heavenly_melody",
+                    "name": "Heavenly Melody",
+                    "amount": 3
+                  },
+                  {
+                    "id": "shards_of_desires",
+                    "name": "Shards of Desires",
+                    "amount": 3
+                  }
+                ]
+              }
+            }
+          ],
+          "embedBuff": {
+            "id": "hp_boost",
+            "name": "HP Boost",
+            "levelReq": 0,
+            "promotionReq": 4,
+            "statusList": [
+              {
+                "key": "Max HP increases by #1[f1]%",
+                "value": 0.06
+              }
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 20000
+              },
+              {
+                "id": "celestial_section",
+                "name": "Celestial Section",
+                "amount": 5
+              },
+              {
+                "id": "fragments_of_impression",
+                "name": "Fragments of Impression",
+                "amount": 4
+              }
+            ]
+          }
+        }
+      ],
+      "embedBonusSkill": {
+        "id": "artificial_flower",
+        "name": "Artificial Flower",
+        "desc": "The CRIT DMG Boost effect provided by the Skill will be extended until the start of the target's next turn.",
+        "type": "",
+        "tag": "",
+        "levels": [
+          {
+            "level": 1,
+            "params": [],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 20000
+              },
+              {
+                "id": "celestial_section",
+                "name": "Celestial Section",
+                "amount": 5
+              },
+              {
+                "id": "tracks_of_destiny",
+                "name": "Tracks of Destiny",
+                "amount": 1
+              },
+              {
+                "id": "past_evils_of_the_borehole_planet_disaster",
+                "name": "Past Evils of the Borehole Planet Disaster",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 1306103,
+      "type": 3,
+      "children": [
+        {
+          "id": 1306208,
+          "type": 1,
+          "children": [
+            {
+              "id": 1306209,
+              "type": 1,
+              "children": [],
+              "embedBuff": {
+                "id": "crit_dmg_boost",
+                "name": "CRIT DMG Boost",
+                "levelReq": 75,
+                "promotionReq": 0,
+                "statusList": [
+                  {
+                    "key": "CRIT DMG increases by #1[f1]%",
+                    "value": 0.107
+                  }
+                ],
+                "materials": [
+                  {
+                    "id": "credit",
+                    "name": "Credit",
+                    "amount": 160000
+                  },
+                  {
+                    "id": "heavenly_melody",
+                    "name": "Heavenly Melody",
+                    "amount": 8
+                  },
+                  {
+                    "id": "shards_of_desires",
+                    "name": "Shards of Desires",
+                    "amount": 8
+                  }
+                ]
+              }
+            },
+            {
+              "id": 1306210,
+              "type": 1,
+              "children": [],
+              "embedBuff": {
+                "id": "hp_boost",
+                "name": "HP Boost",
+                "levelReq": 80,
+                "promotionReq": 0,
+                "statusList": [
+                  {
+                    "key": "Max HP increases by #1[f1]%",
+                    "value": 0.08
+                  }
+                ],
+                "materials": [
+                  {
+                    "id": "credit",
+                    "name": "Credit",
+                    "amount": 160000
+                  },
+                  {
+                    "id": "heavenly_melody",
+                    "name": "Heavenly Melody",
+                    "amount": 8
+                  },
+                  {
+                    "id": "shards_of_desires",
+                    "name": "Shards of Desires",
+                    "amount": 8
+                  }
+                ]
+              }
+            }
+          ],
+          "embedBuff": {
+            "id": "effect_res_boost",
+            "name": "Effect RES Boost",
+            "levelReq": 0,
+            "promotionReq": 6,
+            "statusList": [
+              {
+                "key": "Effect RES increases by #1[f1]%",
+                "value": 0.06
+              }
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 160000
+              },
+              {
+                "id": "heavenly_melody",
+                "name": "Heavenly Melody",
+                "amount": 8
+              },
+              {
+                "id": "shards_of_desires",
+                "name": "Shards of Desires",
+                "amount": 8
+              }
+            ]
+          }
+        }
+      ],
+      "embedBonusSkill": {
+        "id": "nocturne",
+        "name": "Nocturne",
+        "desc": "Increases all allies' ATK by 15%. When there are 1/2/3 Quantum-Type allies in the team, additionally increases Quantum-Type allies' ATK by 5%/15%/30%.",
+        "type": "",
+        "tag": "",
+        "levels": [
+          {
+            "level": 1,
+            "params": [
+              0.05,
+              0.15,
+              0.3,
+              0.15
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 160000
+              },
+              {
+                "id": "heavenly_melody",
+                "name": "Heavenly Melody",
+                "amount": 8
+              },
+              {
+                "id": "tracks_of_destiny",
+                "name": "Tracks of Destiny",
+                "amount": 1
+              },
+              {
+                "id": "past_evils_of_the_borehole_planet_disaster",
+                "name": "Past Evils of the Borehole Planet Disaster",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 1306201,
+      "type": 1,
+      "children": [
+        {
+          "id": 1306204,
+          "type": 1,
+          "children": [],
+          "embedBuff": {
+            "id": "effect_res_boost",
+            "name": "Effect RES Boost",
+            "levelReq": 0,
+            "promotionReq": 3,
+            "statusList": [
+              {
+                "key": "Effect RES increases by #1[f1]%",
+                "value": 0.04
+              }
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 10000
+              },
+              {
+                "id": "celestial_section",
+                "name": "Celestial Section",
+                "amount": 3
+              },
+              {
+                "id": "fragments_of_impression",
+                "name": "Fragments of Impression",
+                "amount": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": 1306207,
+          "type": 1,
+          "children": [],
+          "embedBuff": {
+            "id": "hp_boost",
+            "name": "HP Boost",
+            "levelReq": 0,
+            "promotionReq": 5,
+            "statusList": [
+              {
+                "key": "Max HP increases by #1[f1]%",
+                "value": 0.06
+              }
+            ],
+            "materials": [
+              {
+                "id": "credit",
+                "name": "Credit",
+                "amount": 45000
+              },
+              {
+                "id": "heavenly_melody",
+                "name": "Heavenly Melody",
+                "amount": 3
+              },
+              {
+                "id": "shards_of_desires",
+                "name": "Shards of Desires",
+                "amount": 3
+              }
+            ]
+          }
+        }
+      ],
+      "embedBuff": {
+        "id": "hp_boost",
+        "name": "HP Boost",
+        "levelReq": 1,
+        "promotionReq": 0,
+        "statusList": [
+          {
+            "key": "Max HP increases by #1[f1]%",
+            "value": 0.04
+          }
+        ],
+        "materials": [
+          {
+            "id": "credit",
+            "name": "Credit",
+            "amount": 2500
+          },
+          {
+            "id": "tatters_of_thought",
+            "name": "Tatters of Thought",
+            "amount": 2
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 121,
+        "id": "sacerdos_relived_ordeal",
+        "name": "Sacerdos' Relived Ordeal"
+      },
+      {
+        "_id": 114,
+        "id": "messenger_traversing_hackerspace",
+        "name": "Messenger Traversing Hackerspace"
+      },
+      {
+        "_id": 110,
+        "id": "eagle_of_twilight_line",
+        "name": "Eagle of Twilight Line"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      },
+      {
+        "_id": 310,
+        "id": "broken_keel",
+        "name": "Broken Keel"
+      },
+      {
+        "_id": 312,
+        "id": "penacony_land_of_the_dreams",
+        "name": "Penacony, Land of the Dreams"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "CriticalDamageBase",
+          "name": "CRIT DMG"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "HPAddedRatio",
+          "name": "HP"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "CriticalDamageBase",
+        "name": "CRIT DMG"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "StatusResistanceBase",
+        "name": "Effect RES"
+      }
+    ],
+    "scoreRanks": [
+      229,
+      170
+    ]
+  }
 }

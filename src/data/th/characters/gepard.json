@@ -796,7 +796,7 @@
       "_id": 110403,
       "id": "enduring_bulwark",
       "name": "Enduring Bulwark",
-      "desc": "มอบโล่ที่สามารถดูดซับ DMG ได้เท่ากับ <span style=\"color:#f29e38ff\">#1[i]%</span> ของ DEF ของ Gepard +<span style=\"color:#f29e38ff\">#3[i]</span> ให้กับฝ่ายตัวเองทั้งหมดเป็นเวลา #2[i] เทิร์น",
+      "desc": "มอบโล่ที่สามารถดูดซับ DMG ได้เท่ากับ <span style=\"color:#f29e38ff\">#1[i]%</span> ของ DEF ของ Gepard +<span style=\"color:#f29e38ff\">#3[i]</span> ให้กับฝ่ายเราทั้งหมดเป็นเวลา #2[i] เทิร์น",
       "simpleDesc": "<span style=\"color:#f29e38ff\">มอบโล่</span>ให้กับฝ่ายเราทั้งหมด",
       "type": "ท่าไม้ตาย",
       "tag": "ป้องกัน",
@@ -1444,8 +1444,8 @@
       "_id": 110407,
       "id": "comradery",
       "name": "Comradery",
-      "desc": "หลังจากใช้เทคนิคแล้ว เมื่อเริ่มการต่อสู้ครั้งต่อไป จะมอบโล่ที่สามารถดูดซับ DMG #1[i]% ของ DEF ของ Gepard +#3[i] ให้กับฝ่ายตัวเองทั้งหมด เป็นเวลา #2[i] เทิร์น",
-      "simpleDesc": "ใช้เทคนิคและเมื่อเริ่มการต่อสู้ครั้งต่อไป ฝ่ายตัวเองทั้งหมดจะได้รับโล่",
+      "desc": "หลังจากใช้เทคนิคแล้ว เมื่อเริ่มการต่อสู้ครั้งต่อไป จะมอบโล่ที่สามารถดูดซับ DMG #1[i]% ของ DEF ของ Gepard +#3[i] ให้กับฝ่ายเราทั้งหมด เป็นเวลา #2[i] เทิร์น",
+      "simpleDesc": "ใช้เทคนิคและเมื่อเริ่มการต่อสู้ครั้งต่อไป ฝ่ายเราทั้งหมดจะได้รับโล่",
       "type": "เทคนิค",
       "tag": "ป้องกัน",
       "spBase": null,
@@ -1531,7 +1531,7 @@
       "_id": 110404,
       "id": "faith_moves_mountains",
       "name": "Faith Moves Mountains",
-      "desc": "เมื่อ Gepard อยู่ในการต่อสู้ การต้านทานสถานะ ของฝ่ายตัวเองทั้งหมดจะเพิ่มขึ้น 20%",
+      "desc": "เมื่อ Gepard อยู่ในการต่อสู้ การต้านทานสถานะ ของฝ่ายเราทั้งหมดจะเพิ่มขึ้น 20%",
       "params": [
         0.2
       ],
@@ -1818,5 +1818,93 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 103,
+        "id": "knight_of_purity_palace",
+        "name": "Knight of Purity Palace"
+      },
+      {
+        "_id": 128,
+        "id": "selfenshrouded_recluse",
+        "name": "Self-Enshrouded Recluse"
+      },
+      {
+        "_id": 106,
+        "id": "guard_of_wuthering_snow",
+        "name": "Guard of Wuthering Snow"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 304,
+        "id": "belobog_of_the_architects",
+        "name": "Belobog of the Architects"
+      },
+      {
+        "_id": 310,
+        "id": "broken_keel",
+        "name": "Broken Keel"
+      },
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "ความเร็ว"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "อัตราการฟื้นฟูพลังงาน"
+        },
+        {
+          "key": "DefenceAddedRatio",
+          "name": "DEF"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "DefenceAddedRatio",
+        "name": "DEF"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "ความเร็ว"
+      },
+      {
+        "key": "StatusProbabilityBase",
+        "name": "อัตราสร้างสถานะ"
+      },
+      {
+        "key": "StatusResistanceBase",
+        "name": "ต้านทานสถานะ"
+      }
+    ],
+    "scoreRanks": [
+      285,
+      221
+    ]
+  }
 }

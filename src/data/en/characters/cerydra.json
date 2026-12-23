@@ -428,7 +428,7 @@
       "desc": "Grants \"Military Merit\" to one designated ally character and gives Cerydra #2[i] points of Charge. Charge is capped at #3[i] points. When Charge reaches #4[i] points, automatically upgrades the character's \"Military Merit\" to \"Peerage\" and dispels their <u>Crowd Control debuffs</u>. The character with \"Peerage\" is considered to have \"Military Merit\" simultaneously. The character with \"Peerage\" increases the CRIT DMG for their dealt Skill DMG by <span style=\"color:#f29e38ff\">#1[i]%</span>, increases their All-Type <u>RES PEN</u> by <span style=\"color:#f29e38ff\">#5[f1]%</span>, and triggers <u>Coup de Main</u> when using their Skill on enemy targets. After <u>Coup de Main</u> ends, consumes #4[i] points of Charge to revert \"Peerage\" to \"Military Merit.\"",
       "simpleDesc": "Grants \"Military Merit\" to an ally character and gives Charge to Cerydra. When Charge reaches <span style=\"color:#f29e38ff\">#4[i]</span> points, automatically upgrades the ally character's \"Military Merit\" to \"Peerage.\" The character with \"Peerage\" <span style=\"color:#f29e38ff\">increases the CRIT DMG for their dealt Skill DMG, increases All-Type <u>RES PEN</u></span>, and can trigger <span style=\"color:#f29e38ff\"><u>Coup de Main</u></span>.",
       "type": "Skill",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": 30,
       "bpNeed": 1,
       "bpAdd": null,
@@ -1134,7 +1134,7 @@
       "desc": "The character with \"Military Merit\" increases ATK by an amount equal to <span style=\"color:#f29e38ff\">#2[f1]%</span> of Cerydra's ATK. When the character uses Basic ATK or Skill, Cerydra gains #1[i] Charge. During <u>Coup de Main</u>, Cerydra cannot gain Charge. After the character with \"Military Merit\" uses an attack, Cerydra additionally deals 1 instance of Wind <u>Additional DMG</u> equal to <span style=\"color:#f29e38ff\">#3[i]%</span> of her ATK. This effect can trigger up to #4[i] time(s). The trigger count resets every time Cerydra uses her Ultimate. \"Military Merit\" only takes effect on the most recent target. When the target changes, Cerydra's Charge is reset to 0.",
       "simpleDesc": "The character with \"Military Merit\" <span style=\"color:#f29e38ff\">increases their ATK</span>. When they use Basic ATK or Skill, Cerydra gains Charge. After the character with \"Military Merit\" uses an attack, Cerydra additionally deals minor Wind <u>Additional DMG</u>.",
       "type": "Talent",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -1499,7 +1499,7 @@
       "desc": "After using Technique, gains \"Military Merit.\" When switching the active character, \"Military Merit\" transfers to the current active character. At the start of the next battle, automatically uses Skill 1 time on the character with \"Military Merit\" without consuming any Skill Points.",
       "simpleDesc": "Grants \"Military Merit\" to the current active character. Automatically uses Skill on the character with \"Military Merit\" at the start of the next battle.",
       "type": "Technique",
-      "tag": "Support",
+      "tag": "Assist",
       "spBase": null,
       "bpNeed": -1,
       "bpAdd": null,
@@ -2103,5 +2103,93 @@
         ]
       }
     }
-  ]
+  ],
+  "relicRecommendation": {
+    "sets4": [
+      {
+        "_id": 121,
+        "id": "sacerdos_relived_ordeal",
+        "name": "Sacerdos' Relived Ordeal"
+      },
+      {
+        "_id": 110,
+        "id": "eagle_of_twilight_line",
+        "name": "Eagle of Twilight Line"
+      },
+      {
+        "_id": 102,
+        "id": "musketeer_of_wild_wheat",
+        "name": "Musketeer of Wild Wheat"
+      }
+    ],
+    "sets2": [
+      {
+        "_id": 317,
+        "id": "lushaka_the_sunken_seas",
+        "name": "Lushaka, the Sunken Seas"
+      },
+      {
+        "_id": 302,
+        "id": "fleet_of_the_ageless",
+        "name": "Fleet of the Ageless"
+      },
+      {
+        "_id": 301,
+        "id": "space_sealing_station",
+        "name": "Space Sealing Station"
+      }
+    ],
+    "mainStats": {
+      "body": [
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ],
+      "feet": [
+        {
+          "key": "SpeedDelta",
+          "name": "SPD"
+        },
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ],
+      "planarSphere": [
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ],
+      "linkRope": [
+        {
+          "key": "SPRatioBase",
+          "name": "Energy Regeneration Rate"
+        },
+        {
+          "key": "AttackAddedRatio",
+          "name": "ATK"
+        }
+      ]
+    },
+    "subStats": [
+      {
+        "key": "AttackAddedRatio",
+        "name": "ATK"
+      },
+      {
+        "key": "SpeedDelta",
+        "name": "SPD"
+      },
+      {
+        "key": "CriticalDamageBase",
+        "name": "CRIT DMG"
+      }
+    ],
+    "scoreRanks": [
+      306,
+      252
+    ]
+  }
 }
